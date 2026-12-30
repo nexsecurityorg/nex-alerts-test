@@ -1,0 +1,7 @@
+{
+  "name": "nex-alerts-test",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Test data. An old dependency, on purpose.",
+  "dependencies": { "lodash": "4.17.15" }
+}
